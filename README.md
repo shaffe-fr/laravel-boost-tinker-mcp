@@ -5,7 +5,7 @@ Adds the Tinker MCP tool back to [Laravel Boost](https://github.com/laravel/boos
 ## Installation
 
 ```bash
-composer require shaffe/laravel-boost-tinker-mcp
+composer require shaffe/laravel-boost-tinker-mcp --dev
 ```
 
 The service provider is auto-discovered. The Tinker tool will be automatically registered with Boost.
